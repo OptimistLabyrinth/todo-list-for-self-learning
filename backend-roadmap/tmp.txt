@@ -1,0 +1,85 @@
+<context 1>
+refer ${project_root}/CLAUDE.md for prerequisite
+</context 1>
+
+<request>
+you are a senior backend developer with 50+ years backend development experience
+
+build backend software developer roadmap
+learn by actually implementing various projects
+
+steps: student -> junior -> intermediate -> advanced -> professional -> senior -> tech leader
+
+for each step, create multiple projects to help understand essential concepts, architecture and design as backend developer
+agnostic to language, library, or framework
+
+list projects to build to grasp those essential concepts, architecture and design of backend development
+
+use websearch to fully gather information as much helpful as possible
+</request>
+
+---
+
+<context 1>
+refer ${project_root}/CLAUDE.md for prerequisite
+</context 1>
+
+<context 2>
+refer to ${project_root}/backend-developer-roadmap-projects.md
+</context 2>
+
+<request>
+read and scan level 7 and Cross-Cutting Concerns in backend-developer-roadmap-projects.md
+
+is this enough?
+recommend what should be done here in level 7 to dive deeper and learn much more which appropriate
+use websearch to validate contents
+
+based on gathered information, rewrite plan to accomplish below missions
+1) update backend-developer-roadmap-projects.md
+2) create new file level-07-tech-leader/learning-projects.md
+
+allow update file backend-developer-roadmap-projects.md
+allow create new file level-07-tech-leader/learning-projects.md
+</request>
+
+---
+
+<context 1>
+refer ${project_root}/CLAUDE.md for prerequisite
+</context 1>
+
+<request>
+we will iterate through all projects written in file level-07-tech-leader/learning-projects.md
+
+project 9. Architecture Decision System
+
+read, scan, analyze what we can learn here
+build PRD that satisfies conditions in project 9. Architecture Decision System
+should be agnostic to any specific language, library, or framework
+
+write down into level-07-tech-leader/09-architecture-decision-system.md
+allow create the file
+</request>
+
+---
+
+<context 1>
+refer ${project_root}/CLAUDE.md for prerequisite
+</context 1>
+
+<request>
+PRD is created for project 9 specified in file level-07-tech-leader/learning-projects.md
+validate every factor needed is written in file level-07-tech-leader/09-architecture-decision-system.md
+
+if found any error, list each error labelling each item
+for each error, reason why error and plan how to correct
+</request>
+
+---
+
+if there are clarification questions I should answer, ask me those question by suggesting recommended options each
+
+based on gathered information, rewrite plan to update file
+
+---
